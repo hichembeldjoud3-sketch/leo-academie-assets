@@ -1,0 +1,41 @@
+{
+  "manifest_version": 1,
+  "assets": {
+    "bg_map_night": {
+      "url": "illustrations/bg_map_night.webp",
+      "local_path": "illustrations/bg_map_night.webp",
+      "type": "image",
+      "version": 1
+    },
+    "bg_story_forest": {
+      "url": "illustrations/bg_story_forest.webp",
+      "local_path": "illustrations/bg_story_forest.webp",
+      "type": "image",
+      "version": 1
+    },
+    "sprite_noisette_idle": {
+      "url": "illustrations/noisette_idle.png",
+      "local_path": "illustrations/noisette_idle.png",
+      "type": "image",
+      "version": 1
+    },
+    "audio_berceuse": {
+      "url": "audio/berceuse_lanterne.ogg",
+      "local_path": "audio/berceuse_lanterne.ogg",
+      "type": "ogg",
+      "version": 1
+    },
+    "sfx_star_chime": {
+      "url": "audio/sfx_star_chime.wav",
+      "local_path": "audio/sfx_star_chime.wav",
+      "type": "wav",
+      "version": 1
+    },
+    "story_lanterne_01": {
+      "url": "stories/la_lanterne_etoiles.json",
+      "local_path": "stories/la_lanterne_etoiles.json",
+      "type": "json",
+      "version": 1
+    }
+  }
+}
